@@ -1,154 +1,747 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web7 Tech Solutions | Digital Excellence</title>
-    <meta name="description" content="Premium web development and hosting solutions for your business.">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Web7 Tech Solutions | Digital Engineering for Startups &amp; Growing Brands</title>
+  <meta name="description"
+    content="Web7 Tech Solutions designs, engineers and QA-tests websites and web apps for startups, clinics, retail brands and events. Company sites, e-commerce, hospital booking & billing, digital invitations, MERN, Python and Java. Starts at ₹999.">
+  <meta name="keywords"
+    content="web7 tech solutions, affordable website development kerala, ecommerce website, hospital appointment website, hospital billing software, digital wedding invitation website, MERN developer, Python, Java, QA automation, Sanju Antony">
+  <meta name="author" content="Sanju Antony — Web7 Tech Solutions">
+  <meta name="theme-color" content="#06060b">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Web7 Tech Solutions | Digital Engineering for Growing Brands">
+  <meta property="og:description"
+    content="Websites, e-commerce, healthcare systems and web apps — designed, engineered and tested. Starts at ₹999.">
+  <meta property="og:image" content="https://sanjuantony2255.github.io/Web7/assets/images/opt/web7_logo.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/jpeg" href="./assets/images/opt/favicon.jpg">
+  <link rel="apple-touch-icon" href="./assets/images/opt/web7_logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">Web7 Tech<span style="color:var(--primary)">.</span></a>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-                <a href="contact.html" class="btn btn-primary">Start Project</a>
-            </nav>
-        </div>
-    </header>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Web7 Tech Solutions — home">
+        <img src="./assets/images/opt/web7_logo.jpg" alt="" width="40" height="40">
+        <span class="brand-name">Web<b>7</b> <small>Tech Solutions</small></span>
+      </a>
 
-    <!-- Hero Section -->
-    <section class="hero" style="height: 100vh; display: flex; align-items: center; overflow: hidden;">
-        <div class="glow-bg"
-            style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(0,242,234,0.15) 0%, rgba(0,0,0,0) 70%); border-radius: 50%; pointer-events: none;">
+      <nav class="nav" id="primaryNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#estimator" class="nav-link">Estimator</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#tech" class="nav-link">Technology</a></li>
+          <li><a href="#founder" class="nav-link">About</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Let's talk <i class="fas fa-arrow-right"></i></a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"
+        aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO (Three.js) ============ -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Digital engineering studio &middot; Kerala, India</p>
+
+        <h1 class="hero-title reveal">
+          We engineer digital<br>
+          experiences that<br>
+          <span class="grad-text rotator" id="heroRotator" aria-live="polite">grow brands.</span>
+        </h1>
+
+        <p class="hero-sub reveal">
+          Websites, e-commerce stores, healthcare systems and full-stack web apps &mdash; designed, built and
+          QA-tested by one accountable team, at prices that make sense for startups.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#estimator" class="btn btn-primary btn-lg">Estimate your project <i
+              class="fas fa-arrow-right"></i></a>
+          <a href="#work" class="btn btn-ghost btn-lg"><i class="fas fa-play"></i> See our work</a>
         </div>
 
-        <div class="container" style="position: relative; z-index: 2;">
-            <div style="max-width: 800px;">
-                <h1 style="margin-bottom: 30px;">
-                    Crafting <span class="text-gradient">Digital Experiences</span> That Define the Future.
-                </h1>
-                <p style="font-size: 1.25rem; margin-bottom: 40px; max-width: 600px;">
-                    We build premium websites, robust applications, and provide reliable hosting solutions tailored to
-                    your unique business needs.
-                </p>
-                <div style="display: flex; gap: 20px;">
-                    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
-                    <a href="services.html" class="btn btn-outline">Explore Services</a>
-                </div>
-            </div>
-        </div>
+        <dl class="hero-stats reveal">
+          <div><dt><span class="count" data-to="50">0</span>+</dt><dd>Projects shipped</dd></div>
+          <div><dt>&#8377;<span class="count" data-to="999">0</span></dt><dd>Starting price</dd></div>
+          <div><dt><span class="count" data-to="5">0</span> days</dt><dd>Typical delivery</dd></div>
+          <div><dt><span class="count" data-to="100">0</span>%</dt><dd>QA-tested builds</dd></div>
+        </dl>
+      </div>
 
-        <!-- Decorative Elements -->
-        <div
-            style="position: absolute; right: -10%; top: 20%; width: 500px; height: 500px; background: var(--gradient-main); opacity: 0.1; filter: blur(100px); border-radius: 50%;">
-        </div>
+      <a href="#intro" class="scroll-cue" aria-label="Scroll down"><span></span></a>
     </section>
 
-    <!-- Highlights Section -->
-    <section id="about">
-        <div class="container">
-            <div class="text-center" style="margin-bottom: 60px;">
-                <h2 class="text-gradient">Why Choose Web7?</h2>
-                <p>We combine aesthetic brilliance with technical precision.</p>
-            </div>
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-label="Industries we serve">
+      <div class="marquee-track">
+        <span>Healthcare</span><i>&#10022;</i><span>Retail &amp; Fashion</span><i>&#10022;</i>
+        <span>Startups</span><i>&#10022;</i><span>Automotive</span><i>&#10022;</i>
+        <span>Events &amp; Weddings</span><i>&#10022;</i><span>Communities</span><i>&#10022;</i>
+        <span>Telecom</span><i>&#10022;</i><span>Quality Engineering</span><i>&#10022;</i>
+        <span aria-hidden="true">Healthcare</span><i>&#10022;</i><span aria-hidden="true">Retail &amp; Fashion</span><i>&#10022;</i>
+        <span aria-hidden="true">Startups</span><i>&#10022;</i><span aria-hidden="true">Automotive</span><i>&#10022;</i>
+        <span aria-hidden="true">Events &amp; Weddings</span><i>&#10022;</i><span aria-hidden="true">Communities</span><i>&#10022;</i>
+        <span aria-hidden="true">Telecom</span><i>&#10022;</i><span aria-hidden="true">Quality Engineering</span><i>&#10022;</i>
+      </div>
+    </div>
 
-            <div class="grid-3">
-                <div class="card">
-                    <h3 style="color: var(--primary);">01.</h3>
-                    <h4>Custom Development</h4>
-                    <p>Tailor-made solutions that perform perfectly across all devices and platforms.</p>
-                </div>
-                <div class="card">
-                    <h3 style="color: var(--secondary);">02.</h3>
-                    <h4>Reliable Hosting</h4>
-                    <p>High-speed, secure, and 99.9% uptime hosting for your mission-critical assets.</p>
-                </div>
-                <div class="card">
-                    <h3 style="color: var(--primary);">03.</h3>
-                    <h4>Scalable Growth</h4>
-                    <p>Built with the future in mind, ensuring your digital presence grows with your business.</p>
-                </div>
+    <!-- ============ INTRO STATEMENT ============ -->
+    <section class="section intro" id="intro">
+      <div class="container intro-grid">
+        <p class="label reveal">01 &mdash; Who we are</p>
+        <div>
+          <p class="statement reveal">
+            Web7 is a lean <span class="grad-text">design &amp; engineering</span> partner. We turn ideas into fast,
+            secure, conversion-ready products &mdash; and we test every one before it ships.
+          </p>
+          <div class="intro-points">
+            <div class="point reveal"><i class="fas fa-bolt"></i>
+              <h3>Fast delivery</h3>
+              <p>Most sites go live in 3&ndash;5 days, with daily progress updates on WhatsApp.</p>
             </div>
+            <div class="point reveal"><i class="fas fa-shield-halved"></i>
+              <h3>Tested, not guessed</h3>
+              <p>Playwright &amp; Selenium suites plus manual device checks on every release.</p>
+            </div>
+            <div class="point reveal"><i class="fas fa-handshake"></i>
+              <h3>Direct accountability</h3>
+              <p>You work with the engineer who builds it. No outsourcing, no agency markup.</p>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Recent Works -->
-    <section>
-        <div class="container">
-            <div class="text-center" style="margin-bottom: 60px;">
-                <h2 class="text-gradient">Recent Works</h2>
-                <p>A selection of our latest digital creations.</p>
-            </div>
-
-            <div class="grid-3">
-                <!-- Project 1 -->
-                <div class="card project-card animate-on-scroll" style="padding: 0;">
-                    <div class="project-image">
-                        <span>💻</span>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-tag">E-Commerce</span>
-                        <h4>Luxe Fashion Store</h4>
-                        <p>A high-end clothing retailer platform with seamless checkout and inventory management.</p>
-                        <a href="#" style="color: var(--primary); font-weight: 600;">View Case Study →</a>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="card project-card animate-on-scroll" style="padding: 0;">
-                    <div class="project-image">
-                        <span>📱</span>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-tag">Mobile App</span>
-                        <h4>Fitness Tracker Pro</h4>
-                        <p>Cross-platform mobile application for tracking workouts and nutrition plans.</p>
-                        <a href="#" style="color: var(--primary); font-weight: 600;">View Case Study →</a>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="card project-card animate-on-scroll" style="padding: 0;">
-                    <div class="project-image">
-                        <span>🏢</span>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-tag">Corporate</span>
-                        <h4>TechCorp Global</h4>
-                        <p>Complete brand overhaul and corporate website for a leading IT consultancy.</p>
-                        <a href="#" style="color: var(--primary); font-weight: 600;">View Case Study →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center margin-top">
-                <a href="#" class="btn btn-outline">View All Projects</a>
-            </div>
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="label reveal">02 &mdash; Services</p>
+          <h2 class="section-title reveal">Capabilities built for <span class="grad-text">real business outcomes</span></h2>
         </div>
+
+        <div class="service-list">
+          <article class="service-row reveal">
+            <span class="service-num">01</span>
+            <div class="service-main">
+              <h3>Company &amp; startup websites</h3>
+              <p>Responsive, SEO-ready marketing sites that load fast and turn visitors into WhatsApp leads.</p>
+            </div>
+            <ul class="service-tags">
+              <li>Responsive</li><li>SEO</li><li>Lead capture</li>
+            </ul>
+            <a href="#estimator" class="service-go" aria-label="Estimate a company website"><i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-row reveal">
+            <span class="service-num">02</span>
+            <div class="service-main">
+              <h3>E-commerce &amp; fashion stores</h3>
+              <p>Catalogs, cart, Razorpay / Stripe / UPI checkout, WhatsApp ordering and an admin dashboard.</p>
+            </div>
+            <ul class="service-tags">
+              <li>Catalog</li><li>Payments</li><li>Admin</li>
+            </ul>
+            <a href="https://glowthedesignerhub.vercel.app" target="_blank" rel="noopener" class="service-go"
+              aria-label="View an e-commerce example"><i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-row reveal">
+            <span class="service-num">03</span>
+            <div class="service-main">
+              <h3>Hospital appointments &amp; billing</h3>
+              <p>Doctor slot scheduling, patient notifications and itemised GST invoicing for clinics and hospitals.</p>
+            </div>
+            <ul class="service-tags">
+              <li>Booking</li><li>Billing</li><li>Notifications</li>
+            </ul>
+            <button type="button" class="service-go btn-open-demo" data-demo="hospital-billing"
+              aria-label="Open hospital billing demo"><i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-row reveal">
+            <span class="service-num">04</span>
+            <div class="service-main">
+              <h3>Digital wedding &amp; event invitations</h3>
+              <p>Interactive invites with a live countdown, venue map, music, gallery and WhatsApp RSVP.</p>
+            </div>
+            <ul class="service-tags">
+              <li>Countdown</li><li>RSVP</li><li>Maps</li>
+            </ul>
+            <button type="button" class="service-go btn-open-demo" data-demo="wedding-invite"
+              aria-label="Open wedding invitation demo"><i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-row reveal">
+            <span class="service-num">05</span>
+            <div class="service-main">
+              <h3>Custom full-stack web apps</h3>
+              <p>MERN, Python (FastAPI / Django) and Java (Spring Boot) apps with secure APIs and dashboards.</p>
+            </div>
+            <ul class="service-tags">
+              <li>APIs</li><li>Auth</li><li>Dashboards</li>
+            </ul>
+            <a href="#tech" class="service-go" aria-label="See our technology"><i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-row reveal">
+            <span class="service-num">06</span>
+            <div class="service-main">
+              <h3>QA automation &amp; testing</h3>
+              <p>Regression suites, cross-browser audits and mobile checks for your product or ours.</p>
+            </div>
+            <ul class="service-tags">
+              <li>Playwright</li><li>Selenium</li><li>Postman</li>
+            </ul>
+            <a href="#contact" class="service-go" aria-label="Ask about QA services"><i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer style="padding: 50px 0; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 50px;">
-        <div class="container text-center">
-            <h2 class="logo" style="margin-bottom: 20px;">Web7 Tech Solution<br><span
-                    style="font-size: 1rem; font-weight: 400; color: var(--text-muted);">by Sanju Antony</span></h2>
-            <p style="margin-bottom: 30px;">Empowering businesses with cutting-edge web technologies.</p>
-            <p style="color: rgba(255,255,255,0.3);">&copy; 2025 Web7 Tech Solution by Sanju Antony. All rights
-                reserved.</p>
+    <!-- ============ PROCESS (light) ============ -->
+    <section class="section light process" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="label reveal">03 &mdash; How we work</p>
+          <h2 class="section-title reveal">From brief to launch in four clear steps</h2>
         </div>
-    </footer>
+        <ol class="steps">
+          <li class="step reveal"><span>01</span>
+            <h3>Discover</h3>
+            <p>A quick call or WhatsApp chat to understand goals, audience and budget.</p>
+          </li>
+          <li class="step reveal"><span>02</span>
+            <h3>Design</h3>
+            <p>Wireframes and a visual direction you approve before any code is written.</p>
+          </li>
+          <li class="step reveal"><span>03</span>
+            <h3>Engineer &amp; test</h3>
+            <p>Clean, modular code verified with automated and manual QA on real devices.</p>
+          </li>
+          <li class="step reveal"><span>04</span>
+            <h3>Launch &amp; support</h3>
+            <p>Deployment to GitHub Pages / Vercel, domain setup and post-launch care.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-    <script src="js/main.js"></script>
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="label reveal">04 &mdash; Selected work</p>
+            <h2 class="section-title reveal">Products we've <span class="grad-text">shipped</span></h2>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+            <button type="button" class="filter" data-filter="healthcare" aria-pressed="false">Healthcare</button>
+            <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Web apps</button>
+            <button type="button" class="filter" data-filter="invitation" aria-pressed="false">Invitations</button>
+            <button type="button" class="filter" data-filter="qa" aria-pressed="false">QA</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+
+          <article class="case wide" data-category="ecommerce">
+            <a class="case-media" href="https://glowthedesignerhub.vercel.app" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/glow_fashion.jpg" alt="Glow The Designer Hub fashion store" loading="lazy" width="1100" height="614">
+              <span class="case-live"><span class="dot"></span> Live</span>
+            </a>
+            <div class="case-body">
+              <p class="case-cat">E-commerce &middot; Fashion</p>
+              <h3>Glow The Designer Hub</h3>
+              <p>Luxury bridal and fashion store with catalog filtering, cart and online checkout.</p>
+              <a class="case-link" href="https://glowthedesignerhub.vercel.app" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case wide" data-category="healthcare">
+            <a class="case-media" href="https://manjalydentalclinic.vercel.app/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/dental_clinic.jpg" alt="Manjaly Dental Clinic website" loading="lazy" width="1100" height="614">
+              <span class="case-live"><span class="dot"></span> Live</span>
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Healthcare</p>
+              <h3>Manjaly Dental Clinic</h3>
+              <p>Clinic website with online appointment booking, doctor schedules and service catalog.</p>
+              <a class="case-link" href="https://manjalydentalclinic.vercel.app/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="fullstack">
+            <a class="case-media" href="https://sanjuantony2255.github.io/tiago_digital_showroom_/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/tiago_showroom.jpg" alt="Tata Tiago digital showroom" loading="lazy" width="1024" height="1024">
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Automotive &middot; Interactive</p>
+              <h3>Tiago Digital Showroom</h3>
+              <p>Explore specs, colours, trims and 360&deg; design details in the browser.</p>
+              <a class="case-link" href="https://sanjuantony2255.github.io/tiago_digital_showroom_/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="fullstack">
+            <a class="case-media" href="https://sanjuantony2255.github.io/Church-Website/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/church_portal.jpg" alt="Community church web portal" loading="lazy" width="1024" height="1024">
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Community portal</p>
+              <h3>Church Web Portal</h3>
+              <p>Service announcements, event calendars and parish notices on every device.</p>
+              <a class="case-link" href="https://sanjuantony2255.github.io/Church-Website/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="fullstack">
+            <a class="case-media" href="https://sanjuantony2255.github.io/Sip-trunking/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/sip_trunking.jpg" alt="VoIP SIP trunking documentation platform" loading="lazy" width="1024" height="1024">
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Telecom &middot; React</p>
+              <h3>SIP Trunking Platform</h3>
+              <p>Documentation platform for VoIP architecture, verified with Selenium tests.</p>
+              <a class="case-link" href="https://sanjuantony2255.github.io/Sip-trunking/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="qa">
+            <a class="case-media" href="https://sanjuantony2255.github.io/TestingDoctor/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/testing_doctor.jpg" alt="Testing Doctor QA platform" loading="lazy" width="1100" height="600">
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Quality engineering</p>
+              <h3>Testing Doctor</h3>
+              <p>Testing methodologies, test-case repositories, checklists and frameworks.</p>
+              <a class="case-link" href="https://sanjuantony2255.github.io/TestingDoctor/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="fullstack">
+            <a class="case-media" href="https://sanjuantony2255.github.io/Email-Extractor-Pro/" target="_blank" rel="noopener">
+              <img src="./assets/images/opt/email_extractor.jpg" alt="Email Extractor Pro web utility" loading="lazy" width="1024" height="1024">
+            </a>
+            <div class="case-body">
+              <p class="case-cat">Web utility</p>
+              <h3>Email Extractor Pro</h3>
+              <p>Fast in-browser email parsing with validation and one-click export.</p>
+              <a class="case-link" href="https://sanjuantony2255.github.io/Email-Extractor-Pro/" target="_blank" rel="noopener">Visit site <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="case" data-category="invitation">
+            <button type="button" class="case-media btn-open-demo" data-demo="wedding-invite" aria-label="Open wedding invitation demo">
+              <img src="./assets/images/opt/wedding_invite.jpg" alt="Digital wedding invitation" loading="lazy" width="1100" height="614">
+              <span class="case-live demo"><i class="fas fa-play"></i> Demo</span>
+            </button>
+            <div class="case-body">
+              <p class="case-cat">Invitations &middot; from &#8377;999</p>
+              <h3>Digital Wedding Invites</h3>
+              <p>Live countdown, venue map, music and WhatsApp RSVP for weddings and birthdays.</p>
+              <button type="button" class="case-link btn-open-demo" data-demo="wedding-invite">Try the demo <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </article>
+
+          <article class="case" data-category="healthcare fullstack">
+            <button type="button" class="case-media btn-open-demo" data-demo="hospital-billing" aria-label="Open hospital billing demo">
+              <img src="./assets/images/opt/hospital_billing.jpg" alt="Hospital billing dashboard" loading="lazy" width="1100" height="614">
+              <span class="case-live demo"><i class="fas fa-play"></i> Demo</span>
+            </button>
+            <div class="case-body">
+              <p class="case-cat">Healthcare &middot; Full-stack</p>
+              <h3>Hospital Billing System</h3>
+              <p>Patient ledger, consultations, diagnostics and printable GST receipts.</p>
+              <button type="button" class="case-link btn-open-demo" data-demo="hospital-billing">View the demo <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESTIMATOR ============ -->
+    <section class="section estimator" id="estimator">
+      <div class="container">
+        <div class="section-head">
+          <p class="label reveal">05 &mdash; Project estimator</p>
+          <h2 class="section-title reveal">Know your budget in <span class="grad-text">30 seconds</span></h2>
+          <p class="section-sub reveal">Pick a category and the extras you need. Send the summary to WhatsApp in one tap.</p>
+        </div>
+
+        <div class="calc reveal">
+          <div class="calc-config">
+            <fieldset>
+              <legend><span>1</span> Project category</legend>
+              <div class="calc-types" role="radiogroup" aria-label="Project category">
+                <button type="button" class="calc-type is-selected" role="radio" aria-checked="true" data-type="invitation">
+                  <i class="fas fa-envelope-open-text"></i><b>Digital invitation</b><small>from &#8377;999</small>
+                </button>
+                <button type="button" class="calc-type" role="radio" aria-checked="false" data-type="business">
+                  <i class="fas fa-building"></i><b>Business website</b><small>from &#8377;4,999</small>
+                </button>
+                <button type="button" class="calc-type" role="radio" aria-checked="false" data-type="ecommerce">
+                  <i class="fas fa-bag-shopping"></i><b>E-commerce store</b><small>from &#8377;7,999</small>
+                </button>
+                <button type="button" class="calc-type" role="radio" aria-checked="false" data-type="hospital">
+                  <i class="fas fa-hospital"></i><b>Hospital &amp; billing</b><small>from &#8377;9,999</small>
+                </button>
+                <button type="button" class="calc-type" role="radio" aria-checked="false" data-type="custom">
+                  <i class="fas fa-code"></i><b>Custom web app</b><small>from &#8377;13,999</small>
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>2</span> Add-ons</legend>
+              <div class="calc-addons">
+                <label class="addon"><input type="checkbox" class="calc-addon" value="1500" data-name="Online payment gateway"><span>Online payment gateway</span><em>+&#8377;1,500</em></label>
+                <label class="addon"><input type="checkbox" class="calc-addon" value="1500" data-name="Appointment booking calendar"><span>Appointment booking calendar</span><em>+&#8377;1,500</em></label>
+                <label class="addon"><input type="checkbox" class="calc-addon" value="800" data-name="WhatsApp lead chat"><span>WhatsApp lead chat</span><em>+&#8377;800</em></label>
+                <label class="addon"><input type="checkbox" class="calc-addon" value="2500" data-name="Billing / invoice generator"><span>Billing / invoice generator</span><em>+&#8377;2,500</em></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>3</span> Timeline</legend>
+              <label class="visually-hidden" for="calcTimeline">Delivery timeline</label>
+              <select class="input" id="calcTimeline">
+                <option value="standard" selected>Standard &mdash; 3 to 5 days (included)</option>
+                <option value="rush">Express &mdash; 48 hours (+&#8377;1,200)</option>
+                <option value="flexible">Flexible &mdash; still planning</option>
+              </select>
+            </fieldset>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <p class="calc-kicker">Estimated total</p>
+            <p class="calc-price" id="calcPrice">&#8377;999</p>
+            <p class="calc-note"><i class="fas fa-circle-check"></i> Design, mobile QA &amp; deployment included</p>
+            <dl class="calc-lines">
+              <div><dt>Category</dt><dd id="sumType">Digital invitation</dd></div>
+              <div><dt>Add-ons</dt><dd id="sumAddons">None</dd></div>
+              <div><dt>Timeline</dt><dd id="sumTimeline">Standard (3&ndash;5 days)</dd></div>
+            </dl>
+            <a href="https://wa.me/918921399907" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block" id="calcSend">
+              <i class="fab fa-whatsapp"></i> Send this quote on WhatsApp
+            </a>
+            <p class="calc-foot">Estimates are indicative. Final quote is confirmed after a short call.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING (light) ============ -->
+    <section class="section light pricing" id="pricing">
+      <div class="container">
+        <div class="section-head center">
+          <p class="label reveal">06 &mdash; Packages</p>
+          <h2 class="section-title reveal">Transparent pricing. No retainers, no surprises.</h2>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Event &amp; invitation</h3>
+            <p class="plan-for">Weddings, birthdays, celebrations</p>
+            <p class="plan-price">&#8377;999 <small>one-time</small></p>
+            <ul>
+              <li>Custom festive design</li>
+              <li>Live countdown to the event</li>
+              <li>Google Maps venue pin</li>
+              <li>WhatsApp RSVP</li>
+              <li>Music &amp; photo gallery</li>
+            </ul>
+            <a class="btn btn-dark btn-block" target="_blank" rel="noopener"
+              href="https://wa.me/918921399907?text=Hi%20Sanju%2C%20I%27d%20like%20the%20Event%20%26%20Invitation%20package%20(%E2%82%B9999).">Book invitation</a>
+          </article>
+
+          <article class="plan featured reveal">
+            <span class="plan-badge">Most popular</span>
+            <h3>Startup business site</h3>
+            <p class="plan-for">Companies, agencies, local businesses</p>
+            <p class="plan-price">&#8377;4,999 <small>one-time</small></p>
+            <ul>
+              <li>Up to 5 custom pages / sections</li>
+              <li>Fully responsive &amp; touch-optimised</li>
+              <li>WhatsApp click-to-chat &amp; lead form</li>
+              <li>SEO meta &amp; Google indexing setup</li>
+              <li>Cross-browser QA</li>
+              <li>Free GitHub Pages deployment</li>
+            </ul>
+            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+              href="https://wa.me/918921399907?text=Hi%20Sanju%2C%20I%27d%20like%20the%20Startup%20Business%20Website%20package%20(%E2%82%B94%2C999).">Start my website</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3>Hospital / e-commerce</h3>
+            <p class="plan-for">Clinics, doctors, online stores</p>
+            <p class="plan-price">&#8377;9,999 <small>one-time</small></p>
+            <ul>
+              <li>Appointment booking or online shop</li>
+              <li>Billing / invoice generator</li>
+              <li>Razorpay, Stripe or UPI payments</li>
+              <li>Doctor schedules or product catalog</li>
+              <li>Automated QA verification</li>
+              <li>30 days free maintenance</li>
+            </ul>
+            <a class="btn btn-dark btn-block" target="_blank" rel="noopener"
+              href="https://wa.me/918921399907?text=Hi%20Sanju%2C%20I%27m%20interested%20in%20the%20Hospital%20%2F%20E-commerce%20package%20(%E2%82%B99%2C999).">Book pro package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECH (Three.js) ============ -->
+    <section class="section tech" id="tech">
+      <div class="container tech-grid">
+        <div>
+          <p class="label reveal">07 &mdash; Technology</p>
+          <h2 class="section-title reveal">A modern stack, <span class="grad-text">engineered to scale</span></h2>
+          <p class="section-sub reveal">We pick proven, well-supported technologies so your product stays fast, secure and easy to grow.</p>
+          <ul class="chips reveal">
+            <li><i class="fab fa-react"></i> React</li>
+            <li><i class="fab fa-node-js"></i> Node &amp; Express</li>
+            <li><i class="fas fa-database"></i> MongoDB</li>
+            <li><i class="fab fa-python"></i> Python</li>
+            <li><i class="fab fa-java"></i> Java</li>
+            <li><i class="fab fa-js"></i> JavaScript</li>
+            <li><i class="fab fa-html5"></i> HTML &amp; CSS</li>
+            <li><i class="fas fa-cube"></i> Three.js</li>
+            <li><i class="fas fa-vial-circle-check"></i> Playwright</li>
+            <li><i class="fas fa-robot"></i> Selenium</li>
+            <li><i class="fas fa-paper-plane"></i> Postman</li>
+            <li><i class="fab fa-github"></i> Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="tech-visual reveal">
+          <canvas id="techCanvas" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOUNDER ============ -->
+    <section class="section founder" id="founder">
+      <div class="container founder-grid">
+        <div class="founder-photo reveal">
+          <img src="./assets/images/opt/founder_sanju.jpg" alt="Sanju Antony, founder of Web7 Tech Solutions" loading="lazy" width="800" height="955">
+          <span class="founder-status"><span class="dot"></span> Available for projects</span>
+        </div>
+        <div>
+          <p class="label reveal">08 &mdash; Founder</p>
+          <h2 class="section-title reveal">Sanju Antony</h2>
+          <p class="founder-role reveal">Founder &middot; Full-stack developer &middot; QA engineer</p>
+          <blockquote class="reveal">
+            &ldquo;Every Web7 project is architected, coded and tested by me. You get enterprise-grade care, quick
+            replies and honest pricing.&rdquo;
+          </blockquote>
+          <dl class="creds reveal">
+            <div><dt>Education</dt><dd>MCA postgraduate</dd></div>
+            <div><dt>Experience</dt><dd>Technopark &amp; Infopark, Kerala</dd></div>
+            <div><dt>Engineering</dt><dd>MERN, Python, Java</dd></div>
+            <div><dt>Quality</dt><dd>Selenium, Playwright, manual QA</dd></div>
+          </dl>
+          <div class="founder-actions reveal">
+            <a href="https://sanju-antony.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary">View portfolio <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <button type="button" class="btn btn-ghost" id="copyPhone"><i class="fas fa-copy"></i> Copy number</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA (Three.js wave) ============ -->
+    <section class="cta-band">
+      <canvas id="waveCanvas" aria-hidden="true"></canvas>
+      <div class="container cta-inner">
+        <h2 class="reveal">Have an idea? <span class="grad-text">Let's build it.</span></h2>
+        <p class="reveal">Replies on WhatsApp usually within 15 minutes, 7 days a week.</p>
+        <div class="hero-actions reveal">
+          <a href="https://wa.me/918921399907?text=Hi%20Web7%20Tech%20Solutions%2C%20I%27d%20like%20to%20discuss%20a%20website%20project."
+            target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg"><i class="fab fa-whatsapp"></i> +91 89213 99907</a>
+          <a href="#contact" class="btn btn-ghost btn-lg">Send your brief</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="label reveal">09 &mdash; Contact</p>
+          <h2 class="section-title reveal">Tell us about your project</h2>
+          <p class="section-sub reveal">Share a few details and we'll come back with a tailored proposal that fits your budget and deadline.</p>
+          <ul class="contact-list reveal">
+            <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/918921399907" target="_blank" rel="noopener">+91 89213 99907</a></li>
+            <li><i class="fas fa-envelope"></i><a href="mailto:sanjuantony01@gmail.com">sanjuantony01@gmail.com</a></li>
+            <li><i class="fas fa-location-dot"></i><span>Kerala, India &middot; working worldwide</span></li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="briefForm" novalidate>
+          <div class="field">
+            <label for="fName">Full name <span aria-hidden="true">*</span></label>
+            <input class="input" id="fName" name="name" type="text" autocomplete="name" required>
+            <small class="err" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="fPhone">WhatsApp / phone <span aria-hidden="true">*</span></label>
+            <input class="input" id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel"
+              placeholder="+91 98765 43210" required pattern="^\+?[0-9\s\-]{10,15}$">
+            <small class="err" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="fBusiness">Business / event name</label>
+            <input class="input" id="fBusiness" name="business" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="fService">Service</label>
+            <select class="input" id="fService" name="service">
+              <option>Company website</option>
+              <option>E-commerce store</option>
+              <option>Hospital / clinic system</option>
+              <option>Digital invitation</option>
+              <option>Custom web app</option>
+              <option>Redesign &amp; bug fixing</option>
+              <option>QA &amp; testing</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fBudget">Budget</label>
+            <select class="input" id="fBudget" name="budget">
+              <option>&#8377;999 &ndash; &#8377;4,999</option>
+              <option>&#8377;5,000 &ndash; &#8377;9,999</option>
+              <option>&#8377;10,000 &ndash; &#8377;18,000</option>
+              <option>Custom / enterprise</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fTimeline">Timeline</label>
+            <select class="input" id="fTimeline" name="timeline">
+              <option>Urgent (48&ndash;72 hours)</option>
+              <option selected>Within 1 week</option>
+              <option>2&ndash;3 weeks</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="fMessage">Project details <span aria-hidden="true">*</span></label>
+            <textarea class="input" id="fMessage" name="message" rows="5" required minlength="10"
+              placeholder="Pages you need, features, reference sites you like..."></textarea>
+            <small class="err" aria-live="polite"></small>
+          </div>
+          <div class="field full">
+            <button type="submit" class="btn btn-whatsapp btn-lg btn-block"><i class="fab fa-whatsapp"></i> Send brief via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <img src="./assets/images/opt/web7_logo.jpg" alt="" width="40" height="40" loading="lazy">
+            <span class="brand-name">Web<b>7</b> <small>Tech Solutions</small></span>
+          </a>
+          <p>Design, engineering and quality assurance for startups, clinics, retailers and celebrations.</p>
+          <div class="socials">
+            <a href="https://wa.me/918921399907" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://linkedin.com/in/sanju-antony" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/sanjuantony2255" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://sanju-antony.vercel.app/" target="_blank" rel="noopener" aria-label="Founder portfolio"><i class="fas fa-globe"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Company websites</a></li>
+            <li><a href="#services">E-commerce stores</a></li>
+            <li><a href="#services">Hospital systems</a></li>
+            <li><a href="#services">Digital invitations</a></li>
+            <li><a href="#services">QA &amp; testing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#founder">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="https://wa.me/918921399907" target="_blank" rel="noopener">+91 89213 99907</a></li>
+            <li><a href="mailto:sanjuantony01@gmail.com">sanjuantony01@gmail.com</a></li>
+            <li>Kerala, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Web7 Tech Solutions. All rights reserved.</p>
+        <a href="#home" class="to-top">Back to top <i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+    href="https://wa.me/918921399907?text=Hi%20Web7%20Tech%20Solutions%2C%20I%27d%20like%20to%20discuss%20a%20website%20project.">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Demo modal -->
+  <div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box" tabindex="-1">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/js/main.js" defer></script>
+  <script type="module" src="./assets/js/scene.js"></script>
 </body>
 
 </html>
